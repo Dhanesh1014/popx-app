@@ -1,0 +1,195 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: black;
+}
+
+.mobile-container {
+  width: 375px;
+  min-height: 100vh;
+  background: #f7f8f9;
+  margin: auto;
+  position: relative;
+}
+
+.welcome-page {
+  height: 100vh;
+  display: flex;
+  align-items: flex-end;
+  padding: 30px 20px;
+}
+
+.bottom-content h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #1d2226;
+}
+
+.bottom-content p,
+.subtext {
+  color: #6c757d;
+  line-height: 1.5;
+  margin-bottom: 25px;
+}
+
+.primary-btn,
+.secondary-btn,
+.login-btn {
+  width: 100%;
+  border: none;
+  border-radius: 8px;
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.primary-btn {
+  background: #6c25ff;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.secondary-btn {
+  background: #cebafb;
+  color: black;
+}
+
+.login-btn {
+  background: #cbcbcb;
+  color: white;
+  margin-top: 20px;
+}
+
+.page-padding {
+  padding: 40px 20px;
+}
+
+.heading {
+  font-size: 32px;
+  color: #1d2226;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.input-group {
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.input-group label {
+  position: absolute;
+  top: -9px;
+  left: 14px;
+  background: #f7f8f9;
+  padding: 0 5px;
+  color: #6c25ff;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #d9d9d9;
+  border-radius: 6px;
+  outline: none;
+  background: transparent;
+}
+
+.register-page {
+  padding: 40px 20px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.radio-group {
+  margin-top: 20px;
+}
+
+.radio-group p {
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+input[type="radio"] {
+  accent-color: #6c25ff;
+}
+
+.account-header {
+  background: white;
+  padding: 22px 18px;
+  border-bottom: 1px solid #eee;
+}
+
+.account-header h2 {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.profile-section {
+  padding: 25px 18px;
+  border-bottom: 2px dashed #ddd;
+}
+
+.profile-top {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.profile-image-wrapper {
+  position: relative;
+}
+
+.profile-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+}
+
+.camera-icon {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background: #6c25ff;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+}
+
+.profile-description {
+  color: #444;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+@media (max-width: 400px) {
+  .mobile-container {
+    width: 100%;
+  }
+}
